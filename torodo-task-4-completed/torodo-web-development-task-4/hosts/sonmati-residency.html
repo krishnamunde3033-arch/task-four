@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting here | Sonmati Residency (fictional guest house)</title>
+  <!-- Partner page 1 of 3. Do not change this page's CSS: it is the partner's.
+       Only add the widget: (1) one script tag below, (2) one element in the sidebar. -->
+  <script src="../nadipaar-departures.js" defer></script>
+  <style>
+    html { font-size: 62.5%; }                /* 1rem = 10px on this site */
+    body {
+      margin: 0; background: #14110f; color: #f1e9dc;
+      font: 1.8rem/2 Georgia, "Times New Roman", serif;
+    }
+    * { letter-spacing: .03em; }
+    header, section { all: unset; display: block; }
+    div { padding: 2.4rem; border: 1px dashed #6d5c45; }
+    ul, ol { list-style: square inside; margin: 0; padding: 0 0 0 3rem; }
+    li { padding: 1rem 0; border-bottom: 1px dotted #6d5c45; }
+    h1, h2, h3 { text-transform: uppercase; font-weight: 400; letter-spacing: .2em; }
+    h1 { font-size: 4rem; margin: 0; }
+    h2 { font-size: 2.6rem; }
+    time { color: hotpink; font-weight: 900; }
+    button { all: unset; text-decoration: underline; cursor: pointer; }
+    a { color: #e8b86d; }
+    .row, .status, .header, [part] { background: yellow !important; color: black !important; }
+    .wrap { max-width: 110rem; margin: 0 auto; }
+    .layout { display: flex; flex-wrap: wrap; gap: 3rem; border: 0; padding: 0; }
+    .layout > main { flex: 1 1 40rem; }
+    .sidebar { flex: 0 1 34rem; }
+    .masthead { padding: 4rem 2.4rem; background: #241d18; border-bottom: 3px double #6d5c45; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <h1>Sonmati Residency</h1>
+    <p>A riverside guest house in Bhuvanghat. This guest house is fictional.</p>
+  </header>
+  <div class="wrap">
+    <div class="layout">
+      <main>
+        <h2>Getting here by boat</h2>
+        <p>We are a five-minute walk from Bhuvanghat Main Jetty. Town Crossing boats to Pipaltola leave from Pier A; Island Line boats to Majhi Tapu, Chandrachar and Sarson Char leave from Pier B, 400 m downstream.</p>
+        <p>Our front desk can call a cycle rickshaw for guests with heavy bags. Breakfast is served from <time datetime="07:00">07:00</time>, early enough for the first island boats.</p>
+        <h2>Tips from our staff</h2>
+        <ul>
+          <li>Buy tickets at the counter; it opens at 05:00.</li>
+          <li>Children under 12 must wear a life jacket.</li>
+          <li>In January, morning fog can delay boats by a few minutes.</li>
+        </ul>
+        <p><button type="button">Ask the front desk</button></p>
+      </main>
+      <aside class="sidebar" aria-label="Boats from Bhuvanghat">
+        <h2>Next boats</h2>
+        <nadipaar-departures src="../feeds/BHG.json" limit="5" now="2027-01-15T07:42:00+05:30" style="--nadipaar-accent:#3b1f4a"></nadipaar-departures>
+        <p class="status">Live times by Nadipaar Ferry Co-operative (fictional).</p>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

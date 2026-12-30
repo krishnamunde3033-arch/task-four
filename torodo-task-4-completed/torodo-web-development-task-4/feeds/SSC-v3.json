@@ -1,0 +1,18 @@
+{
+  "schema_version": 3,
+  "generated_at": "2027-01-15T02:11:00Z",
+  "jetty": {
+    "code": "SSC",
+    "name": {
+      "full": "Sarson Char",
+      "short": "Sarson"
+    }
+  },
+  "boats": [
+    {
+      "id": "R2-SSC-0750-WKD",
+      "leaves": "2027-01-15T02:20:00Z",
+      "state": "on_time"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:40:00+05:30",
+  "jetty": {
+    "code": "NYB",
+    "name": "Nayabazar Ghat",
+    "name_short": "Nayabazar"
+  },
+  "departures": [
+    {
+      "trip_id": "R4-NYB-1215-NMK",
+      "route": "R4",
+      "route_name": "Market Boat",
+      "route_name_short": "Market",
+      "to": "Kaithi Ghat <img src=\"y\" onerror=\"window.__nadipaarXss=2\">",
+      "to_short": "Kaithi",
+      "scheduled": "2027-01-15T12:15:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R4-NYB-1615-NMK",
+      "route": "R4",
+      "route_name": "Market Boat",
+      "route_name_short": "Market",
+      "to": "Kaithi Ghat",
+      "to_short": "Kaithi",
+      "scheduled": "2027-01-15T16:15:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-299",
+      "severity": "info",
+      "text": "Market notice <img src=\"x\" onerror=\"window.__nadipaarXss=1\"> read the board",
+      "text_short": "Market <img src=\"x\" onerror=\"window.__nadipaarXss=1\"> see board"
+    }
+  ]
+}

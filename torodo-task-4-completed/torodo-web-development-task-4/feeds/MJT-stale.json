@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:05:00+05:30",
+  "jetty": {
+    "code": "MJT",
+    "name": "Majhi Tapu",
+    "name_short": "Majhi"
+  },
+  "departures": [
+    {
+      "trip_id": "R2-BHG-0740-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "scheduled": "2027-01-15T08:03:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0650-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Bhuvanghat Main Jetty",
+      "to_short": "Bhuvanghat Jetty",
+      "scheduled": "2027-01-15T07:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0750-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Bhuvanghat Main Jetty",
+      "to_short": "Bhuvanghat Jetty",
+      "scheduled": "2027-01-15T08:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0840-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "scheduled": "2027-01-15T09:03:00+05:30",
+      "delay_min": 25,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0850-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Bhuvanghat Main Jetty",
+      "to_short": "Bhuvanghat Jetty",
+      "scheduled": "2027-01-15T09:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": []
+}

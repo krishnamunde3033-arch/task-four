@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T21:09:30+05:30",
+  "jetty": {
+    "code": "CHC",
+    "name": "Chandrachar",
+    "name_short": "Chandrachar"
+  },
+  "departures": [
+    {
+      "trip_id": "R2-SSC-1950-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Bhuvanghat Main Jetty",
+      "to_short": "Bhuvanghat Jetty",
+      "scheduled": "2027-01-15T20:08:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-1840-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "scheduled": "2027-01-15T19:24:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": [],
+  "first_departure_next_day": "2027-01-16T06:24:00+05:30"
+}

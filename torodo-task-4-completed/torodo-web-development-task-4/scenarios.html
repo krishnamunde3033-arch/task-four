@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Departures widget scenarios | Nadipaar Ferry Co-operative (fictional)</title>
+  <meta name="description" content="Every state of the nadipaar-departures widget, for partners and reviewers.">
+  <script src="nadipaar-departures.js" defer></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0 auto; padding: 1rem; max-width: 72rem; color: #1f1630; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+    figure { margin: 0; }
+    figcaption { font-size: .9rem; color: #5d5468; margin-top: .5rem; }
+  </style>
+</head>
+<body>
+  <h1>Departures widget: every state</h1>
+  <p>All times are frozen with the <code>now</code> attribute so the static feeds make sense. Partners would leave <code>now</code> out.</p>
+
+  <div class="grid">
+    <figure><nadipaar-departures src="feeds/BHG.json" limit="5" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>1. Bhuvanghat: five upcoming departures, alerts and delay information.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/BHG.json" limit="5" labels="short" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>2. Bhuvanghat with compact short labels.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/MJT-stale.json" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>3. Majhi Tapu: stale feed warning with the available departures.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/CHC-empty.json" now="2027-01-15T21:10:00+05:30"></nadipaar-departures><figcaption>4. Chandrachar late evening: no more boats today and tomorrow's first departure.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/KTG-v2.json" limit="6" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>5. Kaithi Ghat: version 2 feed with UTC timestamps.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/NYB-xss.json" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>6. Nayabazar: potentially hostile feed text is displayed as plain text.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/PPT-broken.json" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>7. Broken JSON: friendly error message.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/does-not-exist.json" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>8. Missing feed: friendly network error message.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/SSC-v3.json" now="2027-01-15T07:42:00+05:30"></nadipaar-departures><figcaption>9. Unsupported schema version: friendly error message.</figcaption></figure>
+    <figure><nadipaar-departures src="feeds/BHG.json" limit="3" now="2027-01-15T07:42:00+05:30" style="--nadipaar-accent:#176b45;--nadipaar-accent-text:#fff;--nadipaar-radius:0px"></nadipaar-departures><figcaption>10. Partner theme: green header, square corners and three departures.</figcaption></figure>
+  </div>
+
+  <p>Nadipaar Ferry Co-operative is fictional. All feed data is synthetic and created for Torodo.</p>
+</body>
+</html>

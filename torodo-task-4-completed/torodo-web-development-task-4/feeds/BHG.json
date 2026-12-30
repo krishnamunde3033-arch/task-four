@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:41:20+05:30",
+  "jetty": {
+    "code": "BHG",
+    "name": "Bhuvanghat Main Jetty",
+    "name_short": "Bhuvanghat Jetty"
+  },
+  "departures": [
+    {
+      "trip_id": "R1-BHG-0900-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T09:00:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0740-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "pier": "B",
+      "scheduled": "2027-01-15T07:40:00+05:30",
+      "delay_min": 3,
+      "status": "boarding",
+      "vessel": "MV Sonmati 2"
+    },
+    {
+      "trip_id": "R1-BHG-0700-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T07:00:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0840-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "pier": "B",
+      "scheduled": "2027-01-15T08:40:00+05:30",
+      "delay_min": 25,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R1-BHG-0730-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T07:30:00+05:30",
+      "delay_min": 12,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R1-BHG-0800-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T08:00:00+05:30",
+      "delay_min": null,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0640-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "pier": "B",
+      "scheduled": "2027-01-15T06:40:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R1-BHG-0830-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T08:30:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0940-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "pier": "B",
+      "scheduled": "2027-01-15T09:40:00+05:30",
+      "delay_min": 0,
+      "status": "cancelled"
+    },
+    {
+      "trip_id": "R1-BHG-0930-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "scheduled": "2027-01-15T09:30:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R1-BHG-1030-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T10:30:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R1-BHG-1000-WKD",
+      "route": "R1",
+      "route_name": "Town Crossing",
+      "route_name_short": "Town",
+      "to": "Pipaltola",
+      "to_short": "Pipaltola",
+      "pier": "A",
+      "scheduled": "2027-01-15T10:00:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled",
+      "vessel": "MV Sonmati 1"
+    },
+    {
+      "trip_id": "R2-BHG-1040-WKD",
+      "route": "R2",
+      "route_name": "Island Line",
+      "route_name_short": "Island",
+      "to": "Sarson Char",
+      "to_short": "Sarson",
+      "pier": "B",
+      "scheduled": "2027-01-15T10:40:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-201",
+      "severity": "warning",
+      "text": "Fog on the river: morning boats may leave up to 15 minutes late.",
+      "text_short": "Fog: morning boats up to 15 min late."
+    },
+    {
+      "id": "AL-202",
+      "severity": "info",
+      "text": "Island Line boats leave from Pier B, 400 m downstream. Allow 8 minutes to walk.",
+      "text_short": "Island boats: Pier B, 8 min walk."
+    }
+  ]
+}

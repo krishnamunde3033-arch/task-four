@@ -1,0 +1,40 @@
+{
+  "full": {
+    "title": "Next boats",
+    "region": "Next boats from {jetty}",
+    "now": "Now",
+    "to": "to {place}",
+    "pier": "Pier {pier}",
+    "on_time": "On time",
+    "delayed": "Delayed {n} min",
+    "boarding": "Boarding",
+    "cancelled": "Cancelled",
+    "due": "Due",
+    "in_min": "in {n} min",
+    "warning": "Warning",
+    "loading": "Loading departures...",
+    "stale": "Times may be out of date. Last updated {time}.",
+    "empty": "No more boats today.",
+    "first_tomorrow": "First boat tomorrow: {time}",
+    "error": "Departures are not available right now. Please check the notice board at the jetty."
+  },
+  "short": {
+    "title": "Boats",
+    "region": "Boats from {jetty}",
+    "now": "Now",
+    "to": "{place}",
+    "pier": "P{pier}",
+    "on_time": "On time",
+    "delayed": "+{n} min",
+    "boarding": "Board now",
+    "cancelled": "No boat",
+    "due": "Leaving",
+    "in_min": "{n} min",
+    "warning": "Warning",
+    "loading": "Loading...",
+    "stale": "Old times from {time}.",
+    "empty": "No more boats.",
+    "first_tomorrow": "Tomorrow: {time}",
+    "error": "No times right now. See the board at the jetty."
+  }
+}

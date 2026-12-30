@@ -1,0 +1,636 @@
+{
+  "_note": "Do not edit. Generated with the kit; bench.js reads it.",
+  "scenarios": {
+    "bhg_limit5": {
+      "src": "../feeds/BHG.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R1-BHG-0730-WKD",
+        "R2-BHG-0740-WKD",
+        "R1-BHG-0800-WKD",
+        "R1-BHG-0830-WKD",
+        "R1-BHG-0900-WKD"
+      ],
+      "statuses": {
+        "R1-BHG-0730-WKD": "delayed",
+        "R2-BHG-0740-WKD": "boarding",
+        "R1-BHG-0800-WKD": "on-time",
+        "R1-BHG-0830-WKD": "on-time",
+        "R1-BHG-0900-WKD": "on-time"
+      },
+      "row_fragments": {
+        "R1-BHG-0730-WKD": [
+          "07:42",
+          "Pipaltola",
+          "Delayed 12 min",
+          "07:30",
+          "Due"
+        ],
+        "R2-BHG-0740-WKD": [
+          "07:43",
+          "Sarson Char",
+          "Boarding",
+          "in 1 min"
+        ],
+        "R1-BHG-0800-WKD": [
+          "08:00",
+          "Pipaltola",
+          "On time",
+          "in 18 min"
+        ],
+        "R1-BHG-0830-WKD": [
+          "08:30",
+          "Pipaltola",
+          "On time",
+          "in 48 min"
+        ],
+        "R1-BHG-0900-WKD": [
+          "09:00",
+          "Pipaltola",
+          "On time",
+          "in 78 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Bhuvanghat Main Jetty"
+    },
+    "bhg_limit8": {
+      "src": "../feeds/BHG.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "8",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R1-BHG-0730-WKD",
+        "R2-BHG-0740-WKD",
+        "R1-BHG-0800-WKD",
+        "R1-BHG-0830-WKD",
+        "R1-BHG-0900-WKD",
+        "R2-BHG-0840-WKD",
+        "R1-BHG-0930-WKD",
+        "R2-BHG-0940-WKD"
+      ],
+      "statuses": {
+        "R1-BHG-0730-WKD": "delayed",
+        "R2-BHG-0740-WKD": "boarding",
+        "R1-BHG-0800-WKD": "on-time",
+        "R1-BHG-0830-WKD": "on-time",
+        "R1-BHG-0900-WKD": "on-time",
+        "R2-BHG-0840-WKD": "delayed",
+        "R1-BHG-0930-WKD": "on-time",
+        "R2-BHG-0940-WKD": "cancelled"
+      },
+      "row_fragments": {
+        "R1-BHG-0730-WKD": [
+          "07:42",
+          "Pipaltola",
+          "Delayed 12 min",
+          "07:30",
+          "Due"
+        ],
+        "R2-BHG-0740-WKD": [
+          "07:43",
+          "Sarson Char",
+          "Boarding",
+          "in 1 min"
+        ],
+        "R1-BHG-0800-WKD": [
+          "08:00",
+          "Pipaltola",
+          "On time",
+          "in 18 min"
+        ],
+        "R1-BHG-0830-WKD": [
+          "08:30",
+          "Pipaltola",
+          "On time",
+          "in 48 min"
+        ],
+        "R1-BHG-0900-WKD": [
+          "09:00",
+          "Pipaltola",
+          "On time",
+          "in 78 min"
+        ],
+        "R2-BHG-0840-WKD": [
+          "09:05",
+          "Sarson Char",
+          "Delayed 25 min",
+          "08:40",
+          "in 83 min"
+        ],
+        "R1-BHG-0930-WKD": [
+          "09:30",
+          "Pipaltola",
+          "On time",
+          "in 108 min"
+        ],
+        "R2-BHG-0940-WKD": [
+          "09:40",
+          "Sarson Char",
+          "Cancelled"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Bhuvanghat Main Jetty"
+    },
+    "bhg_short": {
+      "src": "../feeds/BHG.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "short",
+      "state": "ready",
+      "trips": [
+        "R1-BHG-0730-WKD",
+        "R2-BHG-0740-WKD",
+        "R1-BHG-0800-WKD",
+        "R1-BHG-0830-WKD",
+        "R1-BHG-0900-WKD"
+      ],
+      "statuses": {
+        "R1-BHG-0730-WKD": "delayed",
+        "R2-BHG-0740-WKD": "boarding",
+        "R1-BHG-0800-WKD": "on-time",
+        "R1-BHG-0830-WKD": "on-time",
+        "R1-BHG-0900-WKD": "on-time"
+      },
+      "row_fragments": {
+        "R1-BHG-0730-WKD": [
+          "07:42",
+          "Pipaltola",
+          "+12 min",
+          "07:30",
+          "Leaving"
+        ],
+        "R2-BHG-0740-WKD": [
+          "07:43",
+          "Sarson",
+          "Board now",
+          "1 min"
+        ],
+        "R1-BHG-0800-WKD": [
+          "08:00",
+          "Pipaltola",
+          "On time",
+          "18 min"
+        ],
+        "R1-BHG-0830-WKD": [
+          "08:30",
+          "Pipaltola",
+          "On time",
+          "48 min"
+        ],
+        "R1-BHG-0900-WKD": [
+          "09:00",
+          "Pipaltola",
+          "On time",
+          "78 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Bhuvanghat Jetty"
+    },
+    "bhg_limit50": {
+      "src": "../feeds/BHG.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "50",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R1-BHG-0730-WKD",
+        "R2-BHG-0740-WKD",
+        "R1-BHG-0800-WKD",
+        "R1-BHG-0830-WKD",
+        "R1-BHG-0900-WKD",
+        "R2-BHG-0840-WKD",
+        "R1-BHG-0930-WKD",
+        "R2-BHG-0940-WKD",
+        "R1-BHG-1000-WKD",
+        "R1-BHG-1030-WKD"
+      ],
+      "statuses": {
+        "R1-BHG-0730-WKD": "delayed",
+        "R2-BHG-0740-WKD": "boarding",
+        "R1-BHG-0800-WKD": "on-time",
+        "R1-BHG-0830-WKD": "on-time",
+        "R1-BHG-0900-WKD": "on-time",
+        "R2-BHG-0840-WKD": "delayed",
+        "R1-BHG-0930-WKD": "on-time",
+        "R2-BHG-0940-WKD": "cancelled",
+        "R1-BHG-1000-WKD": "on-time",
+        "R1-BHG-1030-WKD": "on-time"
+      },
+      "row_fragments": {
+        "R1-BHG-0730-WKD": [
+          "07:42",
+          "Pipaltola",
+          "Delayed 12 min",
+          "07:30",
+          "Due"
+        ],
+        "R2-BHG-0740-WKD": [
+          "07:43",
+          "Sarson Char",
+          "Boarding",
+          "in 1 min"
+        ],
+        "R1-BHG-0800-WKD": [
+          "08:00",
+          "Pipaltola",
+          "On time",
+          "in 18 min"
+        ],
+        "R1-BHG-0830-WKD": [
+          "08:30",
+          "Pipaltola",
+          "On time",
+          "in 48 min"
+        ],
+        "R1-BHG-0900-WKD": [
+          "09:00",
+          "Pipaltola",
+          "On time",
+          "in 78 min"
+        ],
+        "R2-BHG-0840-WKD": [
+          "09:05",
+          "Sarson Char",
+          "Delayed 25 min",
+          "08:40",
+          "in 83 min"
+        ],
+        "R1-BHG-0930-WKD": [
+          "09:30",
+          "Pipaltola",
+          "On time",
+          "in 108 min"
+        ],
+        "R2-BHG-0940-WKD": [
+          "09:40",
+          "Sarson Char",
+          "Cancelled"
+        ],
+        "R1-BHG-1000-WKD": [
+          "10:00",
+          "Pipaltola",
+          "On time",
+          "in 138 min"
+        ],
+        "R1-BHG-1030-WKD": [
+          "10:30",
+          "Pipaltola",
+          "On time",
+          "in 168 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Bhuvanghat Main Jetty"
+    },
+    "bhg_limit_abc": {
+      "src": "../feeds/BHG.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "abc",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R1-BHG-0730-WKD",
+        "R2-BHG-0740-WKD",
+        "R1-BHG-0800-WKD",
+        "R1-BHG-0830-WKD",
+        "R1-BHG-0900-WKD"
+      ],
+      "statuses": {
+        "R1-BHG-0730-WKD": "delayed",
+        "R2-BHG-0740-WKD": "boarding",
+        "R1-BHG-0800-WKD": "on-time",
+        "R1-BHG-0830-WKD": "on-time",
+        "R1-BHG-0900-WKD": "on-time"
+      },
+      "row_fragments": {
+        "R1-BHG-0730-WKD": [
+          "07:42",
+          "Pipaltola",
+          "Delayed 12 min",
+          "07:30",
+          "Due"
+        ],
+        "R2-BHG-0740-WKD": [
+          "07:43",
+          "Sarson Char",
+          "Boarding",
+          "in 1 min"
+        ],
+        "R1-BHG-0800-WKD": [
+          "08:00",
+          "Pipaltola",
+          "On time",
+          "in 18 min"
+        ],
+        "R1-BHG-0830-WKD": [
+          "08:30",
+          "Pipaltola",
+          "On time",
+          "in 48 min"
+        ],
+        "R1-BHG-0900-WKD": [
+          "09:00",
+          "Pipaltola",
+          "On time",
+          "in 78 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Bhuvanghat Main Jetty"
+    },
+    "mjt_stale": {
+      "src": "../feeds/MJT-stale.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "stale",
+      "trips": [
+        "R2-BHG-0740-WKD",
+        "R2-SSC-0750-WKD",
+        "R2-BHG-0840-WKD",
+        "R2-SSC-0850-WKD"
+      ],
+      "statuses": {
+        "R2-BHG-0740-WKD": "on-time",
+        "R2-SSC-0750-WKD": "on-time",
+        "R2-BHG-0840-WKD": "delayed",
+        "R2-SSC-0850-WKD": "on-time"
+      },
+      "row_fragments": {
+        "R2-BHG-0740-WKD": [
+          "08:03",
+          "Sarson Char",
+          "On time",
+          "in 21 min"
+        ],
+        "R2-SSC-0750-WKD": [
+          "08:29",
+          "Bhuvanghat Main Jetty",
+          "On time",
+          "in 47 min"
+        ],
+        "R2-BHG-0840-WKD": [
+          "09:28",
+          "Sarson Char",
+          "Delayed 25 min",
+          "09:03",
+          "in 106 min"
+        ],
+        "R2-SSC-0850-WKD": [
+          "09:29",
+          "Bhuvanghat Main Jetty",
+          "On time",
+          "in 107 min"
+        ]
+      },
+      "message_fragments": [
+        "07:05"
+      ],
+      "jetty": "Majhi Tapu"
+    },
+    "chc_empty": {
+      "src": "../feeds/CHC-empty.json",
+      "now": "2027-01-15T21:10:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "empty",
+      "trips": [],
+      "statuses": {},
+      "row_fragments": {},
+      "message_fragments": [
+        "No more boats today.",
+        "06:24"
+      ],
+      "jetty": "Chandrachar"
+    },
+    "ktg_v2": {
+      "src": "../feeds/KTG-v2.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "6",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R3-PPT-0730-DLY",
+        "R3-LHP-0800-DLY",
+        "R3-PPT-0815-DLY",
+        "R4-KTG-0845-NMK",
+        "R3-LHP-0845-DLY",
+        "R3-PPT-0900-DLY"
+      ],
+      "statuses": {
+        "R3-PPT-0730-DLY": "cancelled",
+        "R3-LHP-0800-DLY": "cancelled",
+        "R3-PPT-0815-DLY": "on-time",
+        "R4-KTG-0845-NMK": "delayed",
+        "R3-LHP-0845-DLY": "on-time",
+        "R3-PPT-0900-DLY": "on-time"
+      },
+      "row_fragments": {
+        "R3-PPT-0730-DLY": [
+          "07:57",
+          "Lohapul",
+          "Cancelled"
+        ],
+        "R3-LHP-0800-DLY": [
+          "08:22",
+          "Pipaltola",
+          "Cancelled"
+        ],
+        "R3-PPT-0815-DLY": [
+          "08:42",
+          "Lohapul",
+          "On time",
+          "in 60 min"
+        ],
+        "R4-KTG-0845-NMK": [
+          "08:50",
+          "Nayabazar Ghat",
+          "Delayed 5 min",
+          "08:45",
+          "in 68 min"
+        ],
+        "R3-LHP-0845-DLY": [
+          "09:07",
+          "Pipaltola",
+          "On time",
+          "in 85 min"
+        ],
+        "R3-PPT-0900-DLY": [
+          "09:27",
+          "Lohapul",
+          "On time",
+          "in 105 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Kaithi Ghat"
+    },
+    "nyb_xss": {
+      "src": "../feeds/NYB-xss.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R4-NYB-1215-NMK",
+        "R4-NYB-1615-NMK"
+      ],
+      "statuses": {
+        "R4-NYB-1215-NMK": "on-time",
+        "R4-NYB-1615-NMK": "on-time"
+      },
+      "row_fragments": {
+        "R4-NYB-1215-NMK": [
+          "12:15",
+          "Kaithi Ghat <img src=\"y\" onerror=\"window.__nadipaarXss=2\">",
+          "On time",
+          "in 273 min"
+        ],
+        "R4-NYB-1615-NMK": [
+          "16:15",
+          "Kaithi Ghat",
+          "On time",
+          "in 513 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Nayabazar Ghat"
+    },
+    "ppt_broken": {
+      "src": "../feeds/PPT-broken.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "error",
+      "trips": [],
+      "statuses": {},
+      "row_fragments": {},
+      "message_fragments": [
+        "Departures are not available right now. Please check the notice board at the jetty."
+      ],
+      "jetty": ""
+    },
+    "ssc_v3": {
+      "src": "../feeds/SSC-v3.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "error",
+      "trips": [],
+      "statuses": {},
+      "row_fragments": {},
+      "message_fragments": [
+        "Departures are not available right now. Please check the notice board at the jetty."
+      ],
+      "jetty": ""
+    },
+    "missing": {
+      "src": "../feeds/does-not-exist.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "error",
+      "trips": [],
+      "statuses": {},
+      "row_fragments": {},
+      "message_fragments": [
+        "Departures are not available right now. Please check the notice board at the jetty."
+      ],
+      "jetty": ""
+    },
+    "chc_partner": {
+      "src": "../feeds/CHC.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "full",
+      "state": "ready",
+      "trips": [
+        "R4-NYB-0715-NMK",
+        "R2-SSC-0750-WKD",
+        "R2-BHG-0740-WKD",
+        "R2-SSC-0850-WKD",
+        "R4-KTG-0845-NMK"
+      ],
+      "statuses": {
+        "R4-NYB-0715-NMK": "boarding",
+        "R2-SSC-0750-WKD": "on-time",
+        "R2-BHG-0740-WKD": "on-time",
+        "R2-SSC-0850-WKD": "on-time",
+        "R4-KTG-0845-NMK": "delayed"
+      },
+      "row_fragments": {
+        "R4-NYB-0715-NMK": [
+          "07:43",
+          "Kaithi Ghat",
+          "Boarding",
+          "in 1 min"
+        ],
+        "R2-SSC-0750-WKD": [
+          "08:08",
+          "Bhuvanghat Main Jetty",
+          "On time",
+          "in 26 min"
+        ],
+        "R2-BHG-0740-WKD": [
+          "08:24",
+          "Sarson Char",
+          "On time",
+          "in 42 min"
+        ],
+        "R2-SSC-0850-WKD": [
+          "09:08",
+          "Bhuvanghat Main Jetty",
+          "On time",
+          "in 86 min"
+        ],
+        "R4-KTG-0845-NMK": [
+          "09:24",
+          "Nayabazar Ghat",
+          "Delayed 5 min",
+          "09:19",
+          "in 102 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Chandrachar"
+    },
+    "nyb_partner_short": {
+      "src": "../feeds/NYB.json",
+      "now": "2027-01-15T07:42:00+05:30",
+      "limit": "5",
+      "labels": "short",
+      "state": "ready",
+      "trips": [
+        "R4-NYB-1215-NMK",
+        "R4-NYB-1615-NMK"
+      ],
+      "statuses": {
+        "R4-NYB-1215-NMK": "on-time",
+        "R4-NYB-1615-NMK": "on-time"
+      },
+      "row_fragments": {
+        "R4-NYB-1215-NMK": [
+          "12:15",
+          "Kaithi",
+          "On time",
+          "273 min"
+        ],
+        "R4-NYB-1615-NMK": [
+          "16:15",
+          "Kaithi",
+          "On time",
+          "513 min"
+        ]
+      },
+      "message_fragments": [],
+      "jetty": "Nayabazar"
+    }
+  }
+}
